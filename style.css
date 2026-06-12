@@ -1,0 +1,235 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    background-color: #f9fafb;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* =========================
+   LEFT PANEL
+========================= */
+
+.left-panel {
+    width: 35%;
+    background-image: url("./images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.logo-banner {
+    margin-top: 180px;
+    height: 150px;
+
+    background: rgba(0, 0, 0, 0.5);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-banner h1 {
+    color: white;
+    font-size: 6rem;
+    letter-spacing: 4px;
+    font-weight: 300;
+}
+
+.photo-credit {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+
+    text-align: center;
+    color: white;
+    font-size: 0.9rem;
+}
+
+/* =========================
+   RIGHT PANEL
+========================= */
+
+.right-panel {
+    width: 65%;
+    background-color: #f9fafb;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.intro {
+    padding: 50px;
+    max-width: 850px;
+
+    font-size: 1.2rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.second-line {
+    margin-top: 30px;
+}
+
+/* =========================
+   FORM
+========================= */
+
+.form-container {
+    background: white;
+
+    padding: 40px 50px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.form-container h2 {
+    margin-bottom: 30px;
+    font-size: 2.2rem;
+}
+
+.form-row {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 5px;
+
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+input {
+    width: 280px;
+    height: 42px;
+
+    padding: 10px;
+
+    border: 1px solid #E5E7EB;
+    border-radius: 4px;
+
+    font-size: 1rem;
+
+    transition: all 0.2s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #3b82f6;
+
+    box-shadow: 0 0 6px rgba(59, 130, 246, 0.3);
+}
+
+/* Show red border only after typing */
+
+input:not(:placeholder-shown):invalid {
+    border-color: red;
+}
+
+/* =========================
+   BUTTON SECTION
+========================= */
+
+.account-section {
+    padding: 40px 50px;
+}
+
+button {
+    background-color: #596D48;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    padding: 14px 55px;
+
+    font-size: 1rem;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    margin-bottom: 20px;
+
+    transition: 0.2s;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.account-section p {
+    font-size: 1rem;
+}
+
+.account-section a {
+    color: #596D48;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.account-section a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .left-panel {
+        width: 100%;
+        min-height: 300px;
+    }
+
+    .right-panel {
+        width: 100%;
+    }
+
+    .logo-banner {
+        margin-top: 80px;
+        height: 120px;
+    }
+
+    .logo-banner h1 {
+        font-size: 4rem;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    .intro,
+    .form-container,
+    .account-section {
+        padding: 25px;
+    }
+}

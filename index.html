@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LEFT PANEL -->
+    <div class="left-panel">
+
+        <div class="logo-banner">
+            <h1>ODIN</h1>
+        </div>
+
+        <div class="photo-credit">
+            Photo by Halie West on Unsplash
+        </div>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="right-panel">
+
+        <div class="intro">
+            <p>
+                This is not a real online service! You know you need something
+                like this in your life to help you realize your deepest dreams.
+                Sign up now to get started.
+            </p>
+
+            <p class="second-line">
+                You know you want to.
+            </p>
+        </div>
+
+        <div class="form-container">
+
+            <h2>Let's do this!</h2>
+
+            <form id="signup-form">
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="fname">FIRST NAME</label>
+                        <input type="text" id="fname" placeholder=" " required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="lname">LAST NAME</label>
+                        <input type="text" id="lname" placeholder=" " required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="email">EMAIL</label>
+                        <input type="email" id="email" placeholder=" " required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="phone">PHONE NUMBER</label>
+                        <input type="tel" id="phone" placeholder=" ">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="password">PASSWORD</label>
+                        <input type="password" id="password" placeholder=" " minlength="8" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="confirm-password">CONFIRM PASSWORD</label>
+                        <input type="password" id="confirm-password" placeholder=" " minlength="8" required>
+                    </div>
+                </div>
+
+            </form>
+
+        </div>
+
+        <div class="account-section">
+            <button type="submit" form="signup-form">
+                Create Account
+            </button>
+
+            <p>
+                Already have an account?
+                <a href="#">Log in</a>
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
